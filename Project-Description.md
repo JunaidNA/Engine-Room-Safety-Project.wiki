@@ -6,11 +6,11 @@ DESCRIPTION:
 The Intelligent Engine Room Monitoring System (IERMS) is a real-time safety and automation system designed to enhance the operational efficiency and safety of engine rooms by continuously monitoring temperature, humidity, and fire hazards. The system integrates multiple sensors and actuators to ensure that environmental conditions remain within optimal limits and to prevent potential hazards such as overheating and fire outbreaks.
 
 Key Features:
-•	Automatic temperature regulation
-•	Humidity control through dehumidifiers or humidifiers
-•	Fire detection and suppression
-•	Alert mechanisms for manual intervention
-•	Real-time monitoring and response system
+1. Automatic temperature regulation
+2. Humidity control through dehumidifiers or humidifiers
+3. Fire detection and suppression
+4. Alert mechanisms for manual intervention
+5. Real-time monitoring and response system
 
 2. System Functionality:
 The IERMS follows a structured decision-making process, as outlined in the flowchart, to regulate engine room conditions and respond to fire hazards.
