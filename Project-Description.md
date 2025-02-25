@@ -12,6 +12,7 @@ Key Features:
 4. Alert mechanisms for manual intervention
 5. Real-time monitoring and response system
 
+
 2. System Functionality:
 The IERMS follows a structured decision-making process, as outlined in the flowchart, to regulate engine room conditions and respond to fire hazards.
 Step 1: Temperature Monitoring & Control
