@@ -1,5 +1,3 @@
-**Welcome to the Intelligent Engine Room Monitoring System (IERMS)!**
-
 # **1. 🔍 Overview of the Project**
 The Intelligent Engine Room Monitoring System (IERMS) is a cyber-physical safety system designed for marine vessels to detect critical environmental hazards in the engine room, such as flame, smoke, and abnormal temperature rises. This system combines embedded sensors, cloud-based IoT platforms, and blockchain-based smart contracts to offer real-time monitoring, immediate alerts, and immutable incident logging. IERMS helps ensure compliance with international maritime regulations including IMO and SOLAS standards, while remaining compact and cost-effective for both modern and older vessels.
 
