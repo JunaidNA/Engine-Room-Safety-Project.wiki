@@ -1,5 +1,6 @@
-Muhammad Junaid Javaid
+# **Team Members**
+1) Muhammad Junaid Javaid
 
-Zulqarnain Mukhtar Mahmood
+2) Zulqarnain Mukhtar Mahmood
 
-Batu Bayark
+3) Batu Bayark
