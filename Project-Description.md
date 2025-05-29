@@ -1,67 +1,62 @@
-Welcome to the Engine-Room-Safety-Project wiki!
+**Welcome to the Intelligent Engine Room Monitoring System (IERMS)!**
 
-DESCRIPTION:
+# 1. 🔍 Overview of the Project
+The Intelligent Engine Room Monitoring System (IERMS) is a cyber-physical safety system designed for marine vessels to detect critical environmental hazards in the engine room, such as flame, smoke, and abnormal temperature rises. This system combines embedded sensors, cloud-based IoT platforms, and blockchain-based smart contracts to offer real-time monitoring, immediate alerts, and immutable incident logging. IERMS helps ensure compliance with international maritime regulations including IMO and SOLAS standards, while remaining compact and cost-effective for both modern and older vessels.
 
-1. Overview
-The Intelligent Engine Room Monitoring System (IERMS) is a real-time safety and automation system designed to enhance the operational efficiency and safety of engine rooms by continuously monitoring temperature, humidity, and fire hazards. The system integrates multiple sensors and actuators to ensure that environmental conditions remain within optimal limits and to prevent potential hazards such as overheating and fire outbreaks.
+# 2.  🚀 Key Features
+•   Multi-Hazard Detection: Detects fire, smoke, and high temperature conditions in real-time.
+•   Automated Alert System: Uses buzzers, LEDs, and relays to trigger immediate local responses.
+•   Wi-Fi & Cloud Connectivity: Transmits data to a mobile MQTT dashboard for real-time remote access.
+•   Blockchain Logging: All incidents are securely recorded on the Ethereum blockchain via smart contracts.
+•   Compact Hardware Design: Built using ESP8266 microcontroller, suitable for embedded ship environments.
+•   Compliance-Ready: Aligns with SOLAS Chapter II and IMO fire safety requirements.
+•   Dashboard Visualization: Cloud interface via IoT MQTT Panel for monitoring and analytics.
 
-Key Features:
-1. Automatic temperature regulation
-2. Humidity control through dehumidifiers or humidifiers
-3. Fire detection and suppression
-4. Alert mechanisms for manual intervention
-5. Real-time monitoring and response system
 
-
-2. System Functionality:
+# 3. ⚙️ System Functionality
 The IERMS follows a structured decision-making process, as outlined in the flowchart, to regulate engine room conditions and respond to fire hazards.
-Step 1: Temperature Monitoring & Control
-1.	The system reads temperature sensor data.
-2.	If the temperature exceeds 45°C, the system: 
-•	Turns on an indicator light to signal high temperature.
-•	Calculates the temperature offset to determine how much cooling adjustment is needed.
-•	Changes the cooling water flow rate to bring the temperature back to normal.
-3.	If the temperature is within limits, no corrective action is taken.
 
-Step 2: Humidity Monitoring & Control
-1.	The system reads data from the relative humidity (RH) sensor.
-2.	Based on RH values: 
-o	If RH > 70% (too high), the system activates a dehumidifier or ventilation to reduce humidity.
-o	If RH < 30% (too low), the system activates a humidifier or water spray to increase humidity.
-o	If RH reaches 50%, the system stops adjustments and considers conditions optimal.
+## 🔥 Flame Detection
+•   Monitoring: An infrared flame sensor detects light wavelengths typically emitted by flames (760–1100 nm).
+•   Control: When flame is detected, a red LED is activated, buzzer sounds a specific tone, and relay may trigger suppression mechanisms. The event is also logged on the blockchain and shown on the MQTT dashboard as:
+•   Dashboard displays: 🔥Flame Detected!
 
-Step 3: Fire Detection & Suppression
-1.	The system collects data from the flame sensor.
-2.	If an open flame is detected: 
-•	The buzzer is activated to signal an emergency.
-•	The fire suppression system is triggered to extinguish the fire.
-3.	If the fire is successfully extinguished, the system stops further action.
-4.	If the fire is not extinguished, a manual intervention alert is triggered for immediate human response.
+## 💨 Smoke Detection
+•   Monitoring: MQ-4 gas sensor detects smoke and combustible gases. Values above a set threshold indicate hazard.
+•   Control: When smoke is detected, the relay is activated (for ventilation or alarms), buzzer plays a warning tone, and a red LED indicates emergency. •   Dashboard displays: 💨Smoke Detected: XX%
+•   The incident is also logged via smart contract.
 
-3. System Components
-Sensors:
-1.	Temperature Sensor – Monitors overheating and regulates cooling.
-2.	Flame Sensor – Detects fire and activates suppression mechanisms.
-3.	Relative Humidity Sensor – Measures moisture levels for humidity control.
+## 🌡️ Temperature Detection
+•   Monitoring: DS18B20 sensor provides digital temperature readings with ±0.5°C accuracy.
+•   Control: When temperature exceeds the threshold (e.g., 45°C), red alert is triggered (LED + buzzer), and control actions like activating fans can be programmed via relay. 
+•   Dashboard displays: 🌡️High Temperature: XX°C
+•   Logged on the blockchain for traceability.
 
-Actuators & Alert Mechanisms:
-4.	Flashing LED – Provides a visual warning for high temperature or fire detection.
-5.	Buzzer – Sounds an alarm when a fire hazard is detected.
-6.	Relay Module – Controls external cooling systems, dehumidifiers, humidifiers, and fire suppression mechanisms.
-7.	Push Button – Allows manual intervention if automatic fire suppression fails.
 
-4. System Benefits
-•	Fire prevention and rapid suppression
-•	Temperature optimization to prevent overheating
-•	Humidity control for better engine performance
-•	Immediate alerts and manual override for emergencies
-•	Continuous real-time monitoring of environmental conditions
+# 4. 🔩 System Components
+## Sensors
+•   Flame Sensor: Detects light intensity of flame up to 100 cm, 60° angle.
+•   MQ-4 Smoke Sensor: Detects methane, LNG, and other gases.
+•   DS18B20 Temperature Sensor: Accurate air temperature monitoring.
 
-REQUIRED SENSORS/ACTUATORS:
-1.	Temperature Sensor
-2.	Flame Sensor
-3.	Relative Humidity Sensor
-4.	Flashing LED
-5.	Buzzer
-6.	Relay Module
-7.	Push Button
+## Actuators
+•   Passive Buzzer: Emits alert tones for different hazards.
+•   LED Indicators: Red LED for emergencies, blue for normal.
+•   Relay Module: Activates external systems (e.g., alarms, fans).
+
+## Other Components
+•   ESP8266 Microcontroller: Core device handling sensor readings, logic processing, and communication.
+•   IoT MQTT Panel: Mobile app dashboard for data visualization.
+•   Wi-Fi Module: Built into ESP8266 for cloud connectivity.
+•   Smart Contract: Ethereum-based logging of incidents.
+
+
+# 5. 🎯 System Benefits
+✅ Real-Time Safety: Immediate detection and alert for critical hazards.
+✅ Remote Monitoring: Cloud-based dashboard accessible from any location.
+✅ Regulatory Compliance: Supports maritime safety rules by IMO & SOLAS.
+✅ Tamper-Proof Logging: Smart contract ensures immutable incident records.
+✅ Cost-Effective: Low hardware and deployment costs for widespread adoption.
+✅ Modular Design: Easy to upgrade with additional sensors or AI algorithms.
+✅ Supports Predictive Maintenance: Future-ready system design enables AI-based extensions.
+
