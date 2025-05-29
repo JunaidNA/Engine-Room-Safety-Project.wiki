@@ -1,9 +1,9 @@
 **Welcome to the Intelligent Engine Room Monitoring System (IERMS)!**
 
-# 1. 🔍 Overview of the Project
+# **1. 🔍 Overview of the Project**
 The Intelligent Engine Room Monitoring System (IERMS) is a cyber-physical safety system designed for marine vessels to detect critical environmental hazards in the engine room, such as flame, smoke, and abnormal temperature rises. This system combines embedded sensors, cloud-based IoT platforms, and blockchain-based smart contracts to offer real-time monitoring, immediate alerts, and immutable incident logging. IERMS helps ensure compliance with international maritime regulations including IMO and SOLAS standards, while remaining compact and cost-effective for both modern and older vessels.
 
-# 2.  🚀 Key Features
+# **2.  🚀 Key Features**
 •   Multi-Hazard Detection: Detects fire, smoke, and high temperature conditions in real-time.
 •   Automated Alert System: Uses buzzers, LEDs, and relays to trigger immediate local responses.
 •   Wi-Fi & Cloud Connectivity: Transmits data to a mobile MQTT dashboard for real-time remote access.
@@ -13,7 +13,7 @@ The Intelligent Engine Room Monitoring System (IERMS) is a cyber-physical safety
 •   Dashboard Visualization: Cloud interface via IoT MQTT Panel for monitoring and analytics.
 
 
-# 3. ⚙️ System Functionality
+# **3. ⚙️ System Functionality**
 The IERMS follows a structured decision-making process, as outlined in the flowchart, to regulate engine room conditions and respond to fire hazards.
 
 ## 🔥 Flame Detection
@@ -33,7 +33,7 @@ The IERMS follows a structured decision-making process, as outlined in the flowc
 •   Logged on the blockchain for traceability.
 
 
-# 4. 🔩 System Components
+# **4. 🔩 System Components**
 ## Sensors
 •   Flame Sensor: Detects light intensity of flame up to 100 cm, 60° angle.
 •   MQ-4 Smoke Sensor: Detects methane, LNG, and other gases.
@@ -51,7 +51,7 @@ The IERMS follows a structured decision-making process, as outlined in the flowc
 •   Smart Contract: Ethereum-based logging of incidents.
 
 
-# 5. 🎯 System Benefits
+# **5. 🎯 System Benefits**
 ✅ Real-Time Safety: Immediate detection and alert for critical hazards.
 ✅ Remote Monitoring: Cloud-based dashboard accessible from any location.
 ✅ Regulatory Compliance: Supports maritime safety rules by IMO & SOLAS.
